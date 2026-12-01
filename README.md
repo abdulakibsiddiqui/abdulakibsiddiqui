@@ -21,6 +21,9 @@
 </p>
 
 ---
+## 📄 Resume
+
+[![Download Resume](https://img.shields.io/badge/Download-My_Resume-blue?style=for-the-badge&logo=adobeacrobatreader)](./Abdul_Akib_Siddiqui_Resume.pdf)
 
 ### Featured Projects
 - **[BEWARE (Escalation Risk Engine)](https://github.com/abdulakibsiddiqui/beware)** — Real-time computer vision & behavioral risk-scoring system using YOLOv8, DeepSORT, FastAPI, React, MongoDB, WebSockets, and Docker.
